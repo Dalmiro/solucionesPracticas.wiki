@@ -1,1 +1,1 @@
-[Soluciones Practicas](https://github.com/Dalmiro/solucionesPracticas/wiki)
+[Soluciones Practicas](https://github.com/Dalmiro/solucionesPracticas/wiki/Soluciones-Practicas)
